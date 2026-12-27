@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanidad del tomate</title>
+<meta name="description" content="Manejo preventivo de enfermedades fúngicas del tomate">
+<link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+<header>
+  <div class="caja">
+    <h1>Sanidad del tomate</h1>
+    <p>Manejo preventivo de enfermedades fúngicas en <i>Solanum lycopersicum</i></p>
+  </div>
+</header>
+<nav><div class="caja">
+  <a href="#fichas">Fichas</a><a href="#sintomas">¿Qué ves?</a><a href="#riesgo">Riesgo</a><a href="#prevencion">Prevención</a><a href="#fuentes">Fuentes</a>
+</div></nav>
+<main class="caja">
+  <section id="fichas"><h2>Fichas por enfermedad</h2><div id="lista" class="rejilla"></div></section>
+
+  <section id="sintomas"><h2>¿Qué ves en tu planta?</h2>
+    <p>Marca los signos que observas.</p>
+    <div id="opciones"></div>
+    <div id="res-sintomas" class="resultado" aria-live="polite">Aún no has marcado ningún signo.</div>
+  </section>
+
+  <section id="riesgo"><h2>Condiciones del cultivo</h2>
+    <p>Indica cómo ha estado el ambiente en los últimos días.</p>
+    <label>Temperatura aproximada: <b id="t-val">20</b> °C
+      <input type="range" id="temp" min="5" max="35" value="20"></label>
+    <label class="op"><input type="checkbox" id="hum"> Humedad muy alta (más del 85 %)</label>
+    <label class="op"><input type="checkbox" id="moj"> Lluvia frecuente o rocío prolongado</label>
+    <label class="op"><input type="checkbox" id="ven"> Poca ventilación</label>
+    <label class="op"><input type="checkbox" id="asp"> Riego por aspersión o alternancia de humedad y sequía</label>
+    <label class="op"><input type="checkbox" id="nut"> Plantas con estrés nutricional</label>
+    <div id="res-riesgo" class="resultado" aria-live="polite"></div>
+  </section>
+
+  <section id="prevencion"><h2>Medidas preventivas</h2><div class="tabla"><table>
+    <thead><tr><th>Enfermedad</th><th>Medidas</th><th>Procedimiento</th><th>Cuándo aplicar</th></tr></thead>
+    <tbody id="tabla"></tbody></table></div></section>
+
+  <section id="fuentes"><h2>Fuentes de consulta</h2><ul>
+    <li><a href="https://www.iniap.gob.ec/">INIAP. Publicaciones técnicas y guías de manejo integrado</a></li>
+    <li><a href="https://www.fao.org/pest-and-pesticide-management/ipm/integrated-pest-management/en/">FAO. Manejo integrado de plagas</a></li>
+    <li><a href="https://ipm.ucanr.edu/agriculture/tomato/">UC IPM. Tomate</a></li>
+    <li><a href="https://www.vegetables.cornell.edu/pest-management/">Cornell University. Manejo de plagas en hortalizas</a></li>
+    <li><a href="https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.31837">CABI Compendium. Solanum lycopersicum</a></li>
+  </ul></section>
+  <p class="aviso">Esta guía es orientativa. No reemplaza el análisis de laboratorio ni la visita de un agrónomo, sobre todo si hay brotes graves o varias enfermedades a la vez.</p>
+</main>
+<footer><div class="caja">Victor Damian Chuisaca Mendez · Programa Jóvenes en Acción · Distrito 01 Azuay · 2026</div></footer>
+<script src="modules/datos.js"></script>
+<script src="modules/app.js"></script>
+</body>
+</html>

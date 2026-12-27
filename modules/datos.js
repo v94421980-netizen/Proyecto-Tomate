@@ -1,0 +1,27 @@
+// Contenido de las Tablas 1 y 2 de la investigación
+const ENFERMEDADES = [
+ {id:"temprano", nombre:"Tizón temprano", agente:"Alternaria solani", color:"#8a5a2b",
+  hojas:"Manchas circulares de color marrón oscuro con anillos concéntricos, como un blanco de tiro. Suelen empezar en las hojas inferiores.",
+  tallos:"Lesiones hundidas y oscuras en la base del tallo y cerca del cáliz del fruto; defoliación progresiva.",
+  condiciones:"Temperaturas de 24 a 29 °C, alternancia de humedad y periodos secos, riego por aspersión y estrés nutricional.",
+  medidas:"Rotación de cultivos, manejo del riego, poda sanitaria y nutrición balanceada.",
+  procedimiento:"Rotar con cultivos no solanáceos durante 2 o 3 años; regar por goteo a la base; retirar hojas inferiores envejecidas o con lesiones.",
+  cuando:"Antes del trasplante, durante todo el ciclo vegetativo y después de lluvias o riegos.",
+  signos:["Manchas marrones con anillos concéntricos","El daño empezó en las hojas de abajo","Lesiones hundidas en la base del tallo o cerca del cáliz"]},
+ {id:"tardio", nombre:"Tizón tardío o lancha", agente:"Phytophthora infestans (oomiceto)", color:"#44604a",
+  hojas:"Lesiones irregulares de aspecto acuoso, con bordes de verde pálido a negro; crecimiento blanco algodonoso en el envés cuando la humedad es alta.",
+  tallos:"Manchas oscuras, firmes y de avance rápido en tallos; podredumbre dura de color marrón bronceado en frutos verdes y maduros.",
+  condiciones:"Temperaturas frescas de 15 a 22 °C, humedad relativa superior al 85 o 90 %, rocío prolongado, lluvia frecuente y poca ventilación.",
+  medidas:"Variedades tolerantes, ventilación en invernadero y monitoreo climático.",
+  procedimiento:"Usar semilla certificada; aumentar la ventilación para bajar la humedad; eliminar de inmediato los focos iniciales y los restos infectados.",
+  cuando:"De forma permanente en épocas frías y húmedas, o cuando se pronostiquen lluvias continuas.",
+  signos:["Manchas irregulares con aspecto mojado","Pelusa blanca algodonosa debajo de la hoja","Frutos con podredumbre dura de color bronceado"]},
+ {id:"moho", nombre:"Moho foliar", agente:"Passalora fulva", color:"#6b6b2a",
+  hojas:"Manchas amarillentas en la parte de arriba de la hoja, con un fieltro aterciopelado verde oliva o grisáceo en el envés.",
+  tallos:"Rara vez ataca los frutos de forma directa, pero la defoliación intensa reduce su tamaño, el vigor y el rendimiento.",
+  condiciones:"Humedad relativa por encima del 85 %, temperaturas de 20 a 25 °C y mala circulación de aire dentro del invernadero.",
+  medidas:"Control del microclima, densidad adecuada de siembra e higiene de la estructura.",
+  procedimiento:"Mantener el espaciamiento recomendado; abrir cortinas o ventanas temprano para disipar la condensación sobre las hojas.",
+  cuando:"Desde el establecimiento en invernadero y, sobre todo, con mucho follaje y en fructificación.",
+  signos:["Manchas amarillas en la cara superior de la hoja","Fieltro verde oliva o gris debajo de la hoja","Se caen muchas hojas dentro del invernadero"]}
+];
